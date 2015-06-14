@@ -1,4 +1,4 @@
-# halApi.ArmInterface Guide
+[[Home|home]]
 
 This is an example on how to use the `de.gymolching.fsb.halApi.ArmInterface` class.
 
