@@ -2,4 +2,4 @@
 
 ## api usage examples
 
-* halApi.ArmInterface
+* [[halApi.ArmInterface|halApi.ArmInterface-Guide]]
